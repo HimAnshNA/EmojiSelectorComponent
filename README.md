@@ -1,5 +1,21 @@
 # React + Vite
 
+
+# Emoji Selector Component 😄
+
+A simple Emoji Mood Selector built using **React + Vite**.
+feel free to use this in your projects 
+
+## Features
+- Emoji state switching
+- Clean UI
+- No Tailwind (pure CSS)
+
+## Run locally
+npm install  
+npm run dev
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
