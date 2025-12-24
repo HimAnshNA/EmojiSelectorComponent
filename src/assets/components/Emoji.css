@@ -1,0 +1,50 @@
+body{
+    font-family: sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  margin-top: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.emoji-box {
+  height: 128px;
+  width: 384px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emoji {
+  font-size: 48px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-group button {
+  height: 28px;
+  width: 80px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(to right, #f97316, #f9a8d4);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-group button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.2);
+}
